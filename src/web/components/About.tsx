@@ -4,7 +4,7 @@ import { motion, useInView } from "motion/react";
 const stats = [
   { value: "10+", label: "Premium Granites" },
   { value: "Global", label: "Vietnam, UAE, US, UK & More" },
-  { value: "5+", label: "Years in Quality Inspection" },
+  { value: "0%", label: "Cracks & Variation" },
   { value: "100%", label: "Quality Assured" },
 ];
 
@@ -36,11 +36,11 @@ export function About() {
             className="lg:col-span-5"
           >
             <h2 className="text-[clamp(2rem,4vw,3.5rem)] font-black leading-[1] tracking-[-0.02em] uppercase text-foreground">
-              Where Nature
+              Rooted In
               <br />
-              Meets
+              Granite,
               <br />
-              <span className="text-stone-gold">Craftsmanship</span>
+              <span className="text-stone-gold">Built To Export</span>
             </h2>
           </motion.div>
 
@@ -52,17 +52,28 @@ export function About() {
             className="lg:col-span-7"
           >
             <p className="text-[16px] lg:text-[18px] leading-[1.8] text-muted-foreground font-light mb-8">
-              <strong className="text-foreground font-semibold">South Stone Exports</strong>, led by{" "}
-              <strong className="text-foreground font-semibold">Venu Challa</strong>, is a trusted name in India's
-              granite export industry. With over 5 years of hands-on experience as a Quality Inspection Manager 
-              in the granite export sector, Venu founded South Stone Exports 2 years ago to build something of his own — 
-              combining deep industry knowledge with a commitment to excellence.
+              I'm <strong className="text-foreground font-semibold">Venu Challa</strong>, founder of{" "}
+              <strong className="text-foreground font-semibold">South Stone Exports</strong>. My family has been
+              involved in granite manufacturing for generations. After spending 5 years as a Quality Inspection
+              Manager at a leading granite export company, I chose to carve my own path — focusing on exporting
+              the finest natural granite to international markets.
             </p>
             <p className="text-[15px] leading-[1.8] text-muted-foreground font-light mb-8">
-              Today, we source, process, and export premium natural granite globally — to Vietnam, UAE, US, UK, and 
-              markets worldwide. Every slab undergoes rigorous quality inspection, backed by direct quarry access 
-              for competitive pricing. We hold valid GST and IEC certifications, ensuring smooth and compliant 
-              international trade.
+              We source our granite directly from quarries across{" "}
+              <strong className="text-foreground font-semibold">Andhra Pradesh, Bengaluru, and Rajasthan</strong>{" "}
+              — where my father has long-standing connections with established quarry owners. This helps us maintain
+              both quality and traceability. At South Stone Exports, we specialize in a variety of finishes including{" "}
+              <strong className="text-foreground font-semibold">
+                Mirror Polish, Flaming, Honed, Lapotra, Leather
+              </strong>{" "}
+              and more. All our natural granite has zero percent cracks, lines, and variation — because we serve
+              customers and premium markets that accept nothing less.
+            </p>
+            <p className="text-[15px] leading-[1.8] text-muted-foreground font-light mb-8">
+              While we've been successful supplying granite in the domestic market through local dealers, we are
+              now exporting globally and looking to build long-term partnerships with importers who value{" "}
+              <strong className="text-foreground font-semibold">purity, transparency, and quality</strong>. We're
+              committed to delivering authentic Indian granite with full export documentation and competitive pricing.
             </p>
             <div className="flex flex-wrap gap-3">
               <span className="inline-flex items-center gap-2 px-4 py-2 bg-secondary text-[11px] tracking-[0.1em] uppercase font-semibold text-foreground">
@@ -82,6 +93,12 @@ export function About() {
                   <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
                 Direct Quarry Access
+              </span>
+              <span className="inline-flex items-center gap-2 px-4 py-2 bg-secondary text-[11px] tracking-[0.1em] uppercase font-semibold text-foreground">
+                <svg className="w-3.5 h-3.5 text-stone-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                Zero Cracks Guaranteed
               </span>
             </div>
           </motion.div>

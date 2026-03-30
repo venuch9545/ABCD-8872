@@ -12,7 +12,7 @@ export function Footer() {
               <span className="text-[10px] tracking-[0.35em] uppercase text-white/40 font-medium">Exports</span>
             </div>
             <p className="text-[13px] text-white/40 leading-relaxed font-light mb-6">
-              Premium Indian granite, sourced and exported with care. Quality you can trust, from quarry to your doorstep.
+              Authentic Indian granite with zero cracks — sourced directly from quarries in Andhra Pradesh, Bengaluru &amp; Rajasthan. Full export documentation &amp; competitive pricing.
             </p>
             {/* Social Icons */}
             <div className="flex items-center gap-4">

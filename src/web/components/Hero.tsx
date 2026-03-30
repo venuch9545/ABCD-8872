@@ -61,7 +61,7 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.8 }}
             className="mt-8 lg:mt-10 text-[15px] lg:text-[18px] text-white/60 max-w-lg leading-relaxed font-light"
           >
-            Sourcing & exporting India's finest natural granite to Vietnam, UAE, US, UK &amp; markets worldwide.
+            Authentic Indian granite with zero cracks, premium finishes &amp; direct quarry sourcing — exported globally.
           </motion.p>
 
           <motion.div
