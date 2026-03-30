@@ -1,41 +1,47 @@
 import { useState } from "react";
+import { Link, useLocation } from "wouter";
 import { getWhatsAppUrl } from "../lib/products";
 
 const navLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Products", href: "#products" },
-  { label: "Certifications", href: "#certifications" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Products", href: "/products" },
+  { label: "Certifications", href: "/certifications" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [location] = useLocation();
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-border">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
-          <a href="#home" className="flex flex-col leading-none">
+          <Link href="/" className="flex flex-col leading-none">
             <span className="text-[15px] lg:text-[18px] font-black tracking-[0.2em] uppercase text-foreground">
               South Stone
             </span>
             <span className="text-[9px] lg:text-[10px] tracking-[0.35em] uppercase text-muted-foreground font-medium">
               Exports
             </span>
-          </a>
+          </Link>
 
           {/* Desktop Nav */}
           <div className="hidden lg:flex items-center gap-10">
             {navLinks.map((link) => (
-              <a
+              <Link
                 key={link.href}
                 href={link.href}
-                className="text-[12px] tracking-[0.15em] uppercase font-medium text-muted-foreground hover:text-foreground transition-colors duration-300"
+                className={`text-[12px] tracking-[0.15em] uppercase font-medium transition-colors duration-300 ${
+                  location === link.href
+                    ? "text-foreground"
+                    : "text-muted-foreground hover:text-foreground"
+                }`}
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
           </div>
 
@@ -73,14 +79,16 @@ export function Navbar() {
       >
         <div className="px-6 pb-6 pt-2 bg-white border-t border-border">
           {navLinks.map((link) => (
-            <a
+            <Link
               key={link.href}
               href={link.href}
               onClick={() => setMobileOpen(false)}
-              className="block py-3 text-[13px] tracking-[0.1em] uppercase font-medium text-foreground border-b border-border/50 last:border-0"
+              className={`block py-3 text-[13px] tracking-[0.1em] uppercase font-medium border-b border-border/50 last:border-0 ${
+                location === link.href ? "text-stone-gold" : "text-foreground"
+              }`}
             >
               {link.label}
-            </a>
+            </Link>
           ))}
           <a
             href={getWhatsAppUrl()}
